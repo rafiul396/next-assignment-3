@@ -79,7 +79,7 @@ Stores every time a user books tickets for an event. It links users and events.
 
 ## ERD
 
-[EventHive ERD]: https://drawsql.app/teams/md-rafiul-islam/diagrams/eventhive
+[EventHive ERD](https://drawsql.app/teams/md-rafiul-islam/diagrams/eventhive)
 
 ## queries.sql Explanation
 
